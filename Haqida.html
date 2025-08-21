@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link rel="icon" href="./images/green_circle_black_bg_30x30.png">
+    <link rel="stylesheet" href="./main.css">
+    <style>
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 350px;
+            height: 100vh;
+            background: #1B1B1B;
+            padding: 20px;
+            transform: translateX(-200%);
+            transition: transform 0.3s ease-in-out;
+            z-index: 1001;
+        }
+
+        .sidebar.open {
+            transform: translateX(0);
+        }
+
+        .sidebar-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.5);
+            display: none;
+            z-index: 1000;
+        }
+
+        .sidebar-overlay.active {
+            display: block;
+        }
+
+
+        main {
+            padding: 20px;
+            transition: margin-left 0.3s ease-in-out;
+        }
+
+        
+
+        .sidebar-active main {
+            margin-left: 0;
+            /* Sidebar yopilganda margin olib tashlanadi */
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white">
+    <div class="sidebar-overlay"></div>
+    <header class="flex justify-between items-center px-5 py-4 border-b border-gray-600 w-full z-10 fixed">
+        <div class="flex items-center gap-5">
+            <button id="menuBtn" class="text-white text-2xl"><i class="fa-solid fa-bars"></i></button>
+            <p class="text-xl font-bold">FIRDAVS.<span class="text-green-400">UZ</span></p>
+        </div>
+        <nav class="header__nav">
+         
+            <div class="header__right">
+                <ul class="header__list">
+                    <li class="header__list">
+                        <a class="header__link" href="./index.html">Bosh sahifa</a>
+                    </li>
+                    <li class="header__list">
+                        <a class="header__link" href="./Haqida.html">Haqida</a>
+                    </li>
+                    <li class="header__list">
+                        <a class="header__link" href="./Loyiha.html">Loyihalar</a>
+                    </li>
+                    <li class="header__list">
+                        <a class="header__link" href="./boglanish1.html">Bog’lanish</a>
+                    </li>
+                </ul>
+                <a href="">
+                    <img src="./images/github link.png" alt="">
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="sidebar-overlay"></div>
+
+    <aside id="sidebar" class="sidebar">
+        <button id="closeBtn">✖</button>
+        <!-- Top Images -->
+        <div class="flex items-center gap-4 pb-3 border-b border-white/25 pl-6"> <img src="./images/left-md 1.png"
+                alt=""> <img src="./images/Frame 1.png" alt=""> <img src="./images/Frame 3.png" alt=""> </div>
+        <!-- Profile -->
+        <div class="py-4 border-b border-white/25 pl-6"> <img class="w-[300px] mx-auto rounded-lg"
+                src="./images/db6bf1dfc678e9630e85cd5f3f33d46ae868e69f.jpg" alt="">
+            <div class="mt-3">
+                <h2 class="text-lg font-medium text-white mb-2">Firdavs S.</h2>
+                <ul class="flex items-center flex-wrap gap-2">
+                    <li class="text-white bg-white/10 px-3 py-1 rounded-md text-xs">Dasturchi</li>
+                    <li class="text-white bg-white/10 px-3 py-1 rounded-md text-xs">Yaxshi bola</li>
+                    <li class="text-white bg-white/10 px-3 py-1 rounded-md text-xs">Odam</li>
+                    <li class="text-white bg-white/10 px-3 py-1 rounded-md text-xs">Pubger</li>
+                    <li class="text-white bg-white/10 px-3 py-1 rounded-md text-xs">Futbol N1 bot</li>
+                </ul>
+            </div>
+        </div> <!-- Contact -->
+        <div class="flex flex-col gap-4 pt-4 pl-6">
+            <div class="flex items-center gap-4"> <img src="./images/Frame 11.png" alt="">
+                <div>
+                    <p class="text-white font-medium text-base">E-pochta</p> <a target="_blank"
+                        class="text-white/70 text-sm"
+                        href="mailto:firdavssodiqov752@gmail.com">firdavssodiqov752@gmail.com</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4"> <img src="./images/Frame 11 (1).png" alt="">
+                <div>
+                    <p class="text-white font-medium text-base">Github</p> <a target="_blank"
+                        class="text-white/70 text-sm"
+                        href="https://github.com/FirdavsSodiqov">github.com/FirdavsSodiqov</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4"> <img src="./images/Frame 11 (2).png" alt="">
+                <div>
+                    <p class="text-white font-medium text-base">Telegram</p> <a target="_blank"
+                        class="text-white/70 text-sm" href="https://t.me/SFR706">@SFR706</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4"> <img src="./images/Frame 11 (3).png" alt="">
+                <div>
+                    <p class="text-white font-medium text-base">Telefon raqam</p>
+                    <p class="text-white/70 text-sm">+998 (93) 323-33-23</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+
+
+
+    <main class="">
+        <section class="flex flex-col items-center text-center px-5 mt-[5%] mx-auto">
+            <div class="w-[240px] flex flex-col gap-[8px] mb-[24px]">
+                <h2 class="font-bold text-[32px] relative inline-block 
+                           after:content-[''] after:block after:h-[8px] after:w-0 after:bg-[#39965F] after:rounded-[10px] 
+                           after:transition-all after:duration-700 after:ease-out hover:after:w-[240px]">
+                    Men haqimda
+                </h2>
+              </div>
+              
+            <div class="max-w-[912px] flex flex-col gap-[10px] items-center">
+                <p class="text-[18px] font-medium text-[#FFFFFFB2]">Men Sodiqov Firdavs veb dasturchisiman. Yoshim 16 da, Toshkent Shahar Yunusobod tumanida tug'ilganman. Qiziqarli, ko’p funksionallika ega bo’lgan va kuchli dizaynga ega bo’lgan dasturlar yaratishga qiziqaman.  </p>
+                <p>Mening vazifam veb saytni foydalanuvchilarga qulay, sayt dizayni foydalanuvchilarga jalb qiluvchi lekin ayni paytda tezkor bo'lishini taminlashdir va saytni moslashuvchan kodlar bilan yaratishdir!  Mening maqsadim veb sayt foydalanuvchilariga barcha qismlarini intuitiv va qulay bo'lishga harakat qilishga qaratilgan. Agar sizga men yaratgan loyihalarim qiziq bo’lsa Loyihalar sahifasiga tashrif buyurishingiz mumkin.</p>
+            </div>
+            <a href="./Loyiha.html">
+                <button class="mt-[32px] bg-[#39965F] py-[8px] px-[44px] rounded-[8px]">Loyihalarim</button>
+            </a>
+          </section>
+          
+        <section class="flex flex-col items-center text-center py-[64px] mx-auto">
+            <div class="w-[300px] flex flex-col gap-[8px] mb-[24px]">
+                <h2 class="font-bold text-[32px] relative inline-block 
+                           after:content-[''] after:block after:h-[8px] after:w-0 after:bg-[#39965F] after:rounded-[10px] 
+                           after:transition-all after:duration-700 after:ease-out hover:after:w-[300px]">
+                  Asbob-uskunalar
+                </h2>
+              </div>
+              
+
+            <ul class="max-w-[912px] w-full flex gap-[20px] flex-wrap">
+                <ul class="grid grid-cols-4 gap-4">
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/html-5 1.svg" alt="HTML" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        HTML
+                      </span>
+                    </li>
+                  
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/css 1.svg" alt="CSS" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        CSS
+                      </span>
+                    </li>
+                  
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/js 1.svg" alt="JavaScript" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        JavaScript
+                      </span>
+                    </li>
+                  
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/figma 1.svg" alt="Figma" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        Figma
+                      </span>
+                    </li>
+                  
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/react 1.svg" alt="React" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        React
+                      </span>
+                    </li>
+                  
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/tailwind 1.svg" alt="Tailwind" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        Tailwind
+                      </span>
+                    </li>
+                  
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/swiper-logo 1.svg" alt="Swiper" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        Swiper
+                      </span>
+                    </li>
+                  
+                    <li class="group relative w-[213px] h-[124px] bg-[#1B1B1B] rounded-[12px] flex items-center justify-center hover:border hover:border-[#39965F]">
+                      <img src="./images/KDpgvguMpGfqaHPjicRK 1.svg" alt="MongoDB" class="group-hover:hidden">
+                      <span class="hidden group-hover:flex absolute inset-0 items-center justify-center text-white text-xl font-bold">
+                        MongoDB
+                      </span>
+                    </li>
+                  </ul>
+                  
+            </ul>
+
+        </section>
+
+        <section class="flex flex-col items-center text-center py-[64px] mx-auto">
+            <div class="w-[415px] flex flex-col gap-[8px] mb-[24px]">
+                <h2 class="font-bold text-[32px] relative inline-block 
+                           after:content-[''] after:block after:h-[8px] after:w-0 after:bg-[#39965F] after:rounded-[10px] 
+                           after:transition-all after:duration-700 after:ease-out hover:after:w-[415px]">
+                           Men nimalar qila olaman
+                </h2>
+              </div>
+            
+
+              <ul class="flex gap-[20px] flex-wrap max-w-[912px] w-full">
+                <li class="flex items-start gap-[14px] max-w-[444px] w-full p-[20px] bg-[#1B1B1B] rounded-[12px]">
+                    <img src="./images/image wrapper.png" alt="">
+                    <div class="flex flex-col items-start max-w-[326px] w-full ">
+                        <h3 class="text-[20px]">Seo</h3>
+                        <p class="text-[#FFFFFFB2] text-[16px]">Qidiruv tizimining natijalarida sayt reytingini yaxshilash</p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-[14px] max-w-[444px] w-full p-[20px] bg-[#1B1B1B] rounded-[12px]">
+                    <img src="./images/image wrapper (1).png" alt="">
+                    <div class="flex flex-col items-start max-w-[326px] w-full ">
+                        <h3 class="text-[20px]">Dizayn</h3>
+                        <p class="text-[#FFFFFFB2] text-[16px]">Kuchli dizayn va kichik detallargacha e’tibor berish</p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-[14px] max-w-[444px] w-full p-[20px] bg-[#1B1B1B] rounded-[12px]">
+                    <img src="./images/image wrapper (2).png" alt="">
+                    <div class="flex flex-col items-start max-w-[326px] w-full ">
+                        <h3 class="text-[20px]">Sifat</h3>
+                        <p class="text-[#FFFFFFB2] text-[16px]">Yuqori darajada saytlarni sifatli ishlab chiqish</p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-[14px] max-w-[444px] w-full p-[20px] bg-[#1B1B1B] rounded-[12px]">
+                    <img src="./images/image wrapper (3).png" alt="">
+                    <div class="flex flex-col items-start max-w-[326px] w-full ">
+                        <h3 class="text-[20px]">Tezkorlik</h3>
+                        <p class="text-[#FFFFFFB2] text-[16px]">Qisqa muddat ichida tezkor sayt ishlab chiqish</p>
+                    </div>
+                </li>
+              </ul>
+
+        </section>
+
+    </main>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const closeBtn = document.getElementById("closeBtn");
+        const sidebar = document.getElementById("sidebar");
+        const overlay = document.querySelector(".sidebar-overlay");
+
+        menuBtn.addEventListener("click", () => {
+            sidebar.classList.add("open");
+            overlay.classList.add("active");
+        });
+
+        closeBtn.addEventListener("click", () => {
+            sidebar.classList.remove("open");
+            overlay.classList.remove("active");
+        });
+
+        overlay.addEventListener("click", () => {
+            sidebar.classList.remove("open");
+            overlay.classList.remove("active");
+        });
+
+    </script>
+</body>
+
+</html>
